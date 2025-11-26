@@ -99,7 +99,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-12 sm:py-16 md:py-20 bg-section-light bg-pattern-dots">
+      <section className="py-8 sm:py-10 md:py-12 bg-section-light bg-pattern-dots">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="section-title text-center text-3xl sm:text-4xl">Bienvenue à Merci Saint-Esprit</h2>
           <p className="section-subtitle text-center text-base sm:text-lg">Découvrez notre mission et nos valeurs</p>
@@ -127,7 +127,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-12 sm:py-16 md:py-20 bg-section-dark bg-pattern-grid">
+      <section className="py-8 sm:py-10 md:py-12 bg-section-dark bg-pattern-grid">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 items-center">
             <div className="order-2 md:order-1 slide-in-left">

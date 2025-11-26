@@ -117,7 +117,7 @@
   }
   
   .section-subtitle {
-    @apply text-base sm:text-lg text-gray-600 mb-8 sm:mb-12 animate-fade-in-up;
+    @apply text-base sm:text-lg text-gray-600 mb-4 sm:mb-6 animate-fade-in-up;
   }
 
   .card {

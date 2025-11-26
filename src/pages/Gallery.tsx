@@ -23,16 +23,16 @@ export default function Gallery() {
 
   return (
     <div>
-      <div className="bg-gradient-to-r from-primary-600 to-primary-400 text-white py-12 sm:py-16 md:py-20">
+      <div className="bg-gradient-to-r from-primary-600 to-primary-400 text-white py-8 sm:py-10 md:py-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6">Galerie Photos</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-2 sm:mb-3">Galerie Photos</h1>
           <p className="text-base sm:text-lg md:text-xl opacity-90">Découvrez la vie de notre communauté en images</p>
         </div>
       </div>
 
-      <section className="py-12 sm:py-16 md:py-20 bg-section-light bg-pattern-waves">
+      <section className="py-8 sm:py-10 md:py-12 bg-section-light bg-pattern-waves">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex flex-wrap justify-center gap-2 sm:gap-4 mb-8 sm:mb-12">
+          <div className="flex flex-wrap justify-center gap-2 sm:gap-4 mb-4 sm:mb-6">
             {categories.map((category) => (
               <button
                 key={category}

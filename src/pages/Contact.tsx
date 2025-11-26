@@ -32,16 +32,16 @@ export default function Contact() {
 
   return (
     <div>
-      <div className="bg-gradient-to-r from-primary-600 to-primary-400 text-white py-12 sm:py-16 md:py-20">
+      <div className="bg-gradient-to-r from-primary-600 to-primary-400 text-white py-8 sm:py-10 md:py-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6">Nous Contacter</h1>
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-2 sm:mb-3">Nous Contacter</h1>
           <p className="text-base sm:text-lg md:text-xl opacity-90">Nous serions heureux de vous entendre et de répondre à vos questions</p>
         </div>
       </div>
 
-      <section className="py-12 sm:py-16 md:py-20 bg-section-light bg-pattern-dots">
+      <section className="py-8 sm:py-10 md:py-12 bg-section-light bg-pattern-dots">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8">
             <div>
               <h2 className="text-2xl sm:text-3xl font-bold mb-6 sm:mb-8">Nos Coordonnées</h2>
 

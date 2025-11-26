@@ -1,0 +1,214 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes floatAnimation {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(93, 104, 255, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(93, 104, 255, 0.6);
+  }
+}
+
+@keyframes diagonal-lines {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 30px 30px;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-white text-gray-900 scroll-smooth;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply px-4 sm:px-6 py-2 sm:py-3 bg-gradient-to-r from-primary-600 to-primary-700 text-white rounded-lg font-semibold hover:from-primary-700 hover:to-primary-800 transition-all duration-300 active:scale-95 shadow-lg hover:shadow-xl;
+  }
+  
+  .btn-secondary {
+    @apply px-4 sm:px-6 py-2 sm:py-3 bg-gradient-to-r from-gold-500 to-gold-600 text-gray-900 rounded-lg font-semibold hover:from-gold-600 hover:to-gold-700 transition-all duration-300 active:scale-95 shadow-lg hover:shadow-xl;
+  }
+  
+  .section-title {
+    @apply text-3xl sm:text-4xl lg:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 animate-fade-in-up;
+  }
+  
+  .section-subtitle {
+    @apply text-base sm:text-lg text-gray-600 mb-8 sm:mb-12 animate-fade-in-up;
+  }
+
+  .card {
+    @apply bg-white rounded-lg shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1;
+  }
+
+  .card-primary {
+    @apply card bg-gradient-to-br from-primary-50 to-primary-100 border border-primary-200;
+  }
+
+  .card-gold {
+    @apply card bg-gradient-to-br from-gold-50 to-gold-100 border border-gold-200;
+  }
+
+  .fade-in-up {
+    animation: fadeInUp 0.6s ease-out;
+  }
+
+  .fade-in-down {
+    animation: fadeInDown 0.6s ease-out;
+  }
+
+  .slide-in-left {
+    animation: slideInLeft 0.6s ease-out;
+  }
+
+  .slide-in-right {
+    animation: slideInRight 0.6s ease-out;
+  }
+
+  .scale-in {
+    animation: scaleIn 0.4s ease-out;
+  }
+
+  .float {
+    animation: floatAnimation 3s ease-in-out infinite;
+  }
+
+  .glow {
+    animation: glow 2s ease-in-out infinite;
+  }
+
+  .icon-box {
+    @apply w-16 h-16 rounded-full flex items-center justify-center text-white shadow-lg transition-all duration-300 hover:scale-110;
+  }
+
+  .icon-box-primary {
+    @apply icon-box bg-gradient-to-br from-primary-600 to-primary-700;
+  }
+
+  .icon-box-gold {
+    @apply icon-box bg-gradient-to-br from-gold-500 to-gold-600;
+  }
+
+  .bg-pattern-dots {
+    background-image: 
+      radial-gradient(circle, rgba(123, 93, 174, 0.08) 1px, transparent 1px);
+    background-size: 30px 30px;
+    background-position: 0 0;
+  }
+
+  .bg-pattern-grid {
+    background-image: 
+      linear-gradient(90deg, rgba(123, 93, 174, 0.05) 1px, transparent 1px),
+      linear-gradient(rgba(123, 93, 174, 0.05) 1px, transparent 1px);
+    background-size: 30px 30px;
+  }
+
+  .bg-pattern-diagonal {
+    background-image:
+      repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(252, 211, 77, 0.04) 35px, rgba(252, 211, 77, 0.04) 70px);
+  }
+
+  .bg-pattern-waves {
+    background-image:
+      radial-gradient(ellipse 800px 100px at 50% 0%, rgba(123, 93, 174, 0.08), transparent 80%);
+  }
+
+  .bg-gradient-light {
+    @apply bg-gradient-to-br from-primary-50 via-white to-primary-50;
+  }
+
+  .bg-gradient-gold-light {
+    @apply bg-gradient-to-br from-gold-50 via-white to-primary-50;
+  }
+
+  .bg-section-light {
+    @apply bg-gradient-to-r from-white via-primary-50 to-white;
+  }
+
+  .bg-section-dark {
+    @apply bg-gradient-to-b from-gray-50 to-gray-100;
+  }
+}

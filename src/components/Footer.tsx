@@ -1,4 +1,4 @@
-import { Mail, Phone, MapPin, Facebook, Instagram, Youtube, Music } from 'lucide-react'
+import { Mail, Phone, Facebook, Instagram, Youtube, Music } from 'lucide-react'
 import Logo from './Logo'
 
 export default function Footer() {

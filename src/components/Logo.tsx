@@ -1,4 +1,10 @@
-export default function Logo({ size = 'default', showText = true, isDark = false }) {
+interface LogoProps {
+  size?: 'small' | 'default' | 'large' | 'xlarge'
+  showText?: boolean
+  isDark?: boolean
+}
+
+export default function Logo({ size = 'default', showText = true, isDark = false }: LogoProps) {
   const sizeMap = {
     small: { img: 'w-10 h-10 sm:w-12 sm:h-12', text: 'text-xs sm:text-sm' },
     default: { img: 'w-20 h-20 sm:w-24 sm:h-24 md:w-28 md:h-28', text: 'text-sm sm:text-base md:text-lg' },
@@ -6,7 +12,7 @@ export default function Logo({ size = 'default', showText = true, isDark = false
     xlarge: { img: 'w-36 h-36 sm:w-40 sm:h-40 md:w-44 md:h-44', text: 'text-lg sm:text-xl md:text-2xl' }
   }
 
-  const config = sizeMap[size] || sizeMap.default
+  const config = sizeMap[size as keyof typeof sizeMap] || sizeMap.default
 
   return (
     <div className="flex items-center -space-x-1 sm:-space-x-0.5 md:gap-0">
